@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#111717">
+<title>Duskwake</title>
+<link rel="icon" href="art/crest.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="world" tabindex="0" aria-label="Duskwake, third-person action RPG"></canvas>
+<div id="glass"></div>
+<div id="hud" hidden>
+  <div id="meters" aria-label="Character status">
+    <div id="meterlines">
+      <div class="meter" id="hp"><div class="trail"></div><div class="fill"></div><span></span></div>
+      <div class="meter" id="fp"><div class="trail"></div><div class="fill"></div><span></span></div>
+      <div class="meter" id="st"><div class="trail"></div><div class="fill"></div><span></span></div>
+      <div id="ward" title="Drake ward absorbs the next hit" hidden></div>
+      <div id="plumes" title="Tallow · Melee hits before a dive" hidden><i></i><i></i><i></i></div>
+    </div>
+    <button class="crest" data-do="satchel" aria-label="Open satchel" title="Satchel [I]"><img src="art/crest.webp" alt=""></button>
+  </div>
+  <div id="bearing"><canvas id="compass" width="900" height="152"></canvas></div>
+  <div id="tools">
+    <button id="ride" data-do="ride" hidden aria-label="Call Bracken" class="round">
+      <svg viewBox="0 0 32 32"><path d="M4 3l8 6q4-1.6 8 0l8-6-.7 11 2.2 5-6 2.6L16 29l-7.5-7.4-6-2.6 2.2-5Z M5 7l3 5 M27 7l-3 5 M8 16l4.8 2.6 2.3 6M24 16l-4.8 2.6-2.3 6M13.5 24.5h5L16 27z" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <kbd>Z</kbd>
+    </button>
+    <button data-do="map" aria-label="Map" title="Map [M]" class="round">
+      <svg viewBox="0 0 32 32"><path d="M3 8l8-4 10 4 8-4v20l-8 4-10-4-8 4zM11 4v20M21 8v20" stroke-linejoin="round"/><path d="M6 17c5-6 7 3 12-2s6-3 8-7" stroke-dasharray="2.2 2.2"/></svg>
+    </button>
+    <button data-do="pause" aria-label="Pause and menu" title="Menu [Esc]" class="round">
+      <svg viewBox="0 0 32 32"><path d="M5 8h22M5 16h22M5 24h22" stroke-width="2"/></svg>
+    </button>
+  </div>
+  <div id="area" class="location"><span>Windscar Ridge</span><div class="filigree"><i></i></div></div>
+  <div id="nameplates"></div>
+  <div id="slots">
+    <button data-do="light" class="slot sword selected" title="Light attack [Left click / J]" aria-label="Light attack">
+      <i class="artwork"></i><b class="corners"></b><kbd class="mb1"><i></i></kbd>
+    </button>
+    <button data-do="cast" class="slot spell" title="Spirit bolt [C]" aria-label="Cast spirit bolt">
+      <i class="artwork"></i><b class="corners"></b><kbd>C</kbd>
+    </button>
+    <button data-do="heal" class="slot heal" title="Ruby draught [R]" aria-label="Drink healing draught">
+      <i class="artwork"></i><b class="corners"></b><strong id="flasks"></strong><kbd>R</kbd>
+    </button>
+  </div>
+  <button id="technique" data-do="technique" hidden><kbd>T</kbd><span>Dawn arc</span></button>
+  <div id="amber" title="Amber · Spend at a brazier">
+    <svg viewBox="0 0 36 42"><g stroke="currentColor" fill="none" stroke-width="1.1"><path d="M18 1L28 23 18 40 8 23Z M18 1v39M8 23l10-6 10 6-10 5Z"/><path fill="currentColor" d="M18 1l2 17 8 5-10-6Z M18 27l-10-4 10 17Z M8 18l-6-4 7 15M28 18l6-4-7 15"/></g></svg>
+    <span>0</span><em></em>
+  </div>
+  <div id="guidance"></div>
+  <div id="hint"></div>
+  <div id="interact"></div>
+  <div id="counter"></div>
+  <div id="boss"><div><span>Orra</span><i></i></div><div class="meter"><div class="trail"></div><div class="fill"></div></div></div>
+  <div id="notice"></div>
+  <div id="banner"></div>
+  <div id="blush"></div>
+  <div id="death"></div>
+  <div id="touch"></div>
+</div>
+<main id="overlay" hidden></main>
+<div id="loading" role="status"><img src="art/crest.webp" alt=""><h1>Duskwake</h1><div><i></i></div><p>Sound the two bells to open the high crossing.</p></div>
+<div id="device" role="alert" hidden>Graphics interrupted. The game is paused while the view recovers.</div>
+<script src="duskwake.js"></script>
+</body>
+</html>

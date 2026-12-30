@@ -1,0 +1,14 @@
+@font-face{font-family:Cinzel;font-weight:500;src:url('fonts/cinzel.woff2') format('woff2');font-display:swap}
+@font-face{font-family:Garamond;src:url('fonts/eb-garamond.woff2') format('woff2');font-display:swap}
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none}
+body,html{width:100%;height:100%;margin:0;overflow:hidden;background:#0d1214;color:#fff4dc;font-family:Garamond,serif;touch-action:none}
+#world,#loading,#glass{position:fixed;inset:0;width:100%;height:100%;outline:none}
+#glass{pointer-events:none}
+#loading{z-index:20;display:flex;flex-direction:column;justify-content:center;align-items:center;background:radial-gradient(ellipse,#243137,#080c0f 80%);transition:opacity .42s;pointer-events:none}
+#loading img{width:88px;margin-bottom:8px;filter:drop-shadow(0 3px 14px #000b)}
+#loading h1{font:500 clamp(31px,6.6vw,84px) Cinzel,serif;letter-spacing:.18em;margin:10px 0 16px .18em;color:#dfc999;text-transform:uppercase}
+#loading div{width:clamp(210px,33vw,395px);height:1px;background:#a9936d44}
+#loading i{display:block;width:0;height:100%;background:#dfbf79;transition:width .25s}
+#loading p{font-size:clamp(16px,1.43vw,25px);text-align:center;line-height:1.32;color:#deccaa;margin:1.5em 9vw 0}
+#loading .round{margin-top:1.35em}
+#device{position:fixed;left:0;top:0;width:100%;padding:.46em 1em;text-align:center;background:#291c0efa;color:#fff4d8;z-index:31;pointer-events:none;border-bottom:1px solid #e8ba6e}
