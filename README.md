@@ -2,7 +2,7 @@
 
 An original, single-player, third-person action RPG set in a valley suspended above the clouds. A bell keeper has held the sun in the west for forty years. Two towers still answer a human hand.
 
-![[Attachments/Duskwake-gameplay.mp4]]
+[Watch demo](media/Duskwake-gameplay.mp4)
 
 ## Play
 
