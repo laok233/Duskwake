@@ -6,8 +6,6 @@ An original, single-player, third-person action RPG set in a valley suspended ab
 
 Open **Duskwake.html** in a current desktop browser with WebGL 2 and hardware acceleration. The game opens directly on Windscar Ridge. Press a key or click to enable audio. Fullscreen, sound, difficulty, camera and graphics controls are in **Settings**.
 
-If your browser restricts local HTML files, serve the web build using the commands below. A private Site requires the owner’s signed-in account. The game itself runs entirely on your device once it has loaded.
-
 ### First steps
 
 1. Walk down the slope. Look for an amber cache to the left of the path. Lock on when the first sentry approaches.
