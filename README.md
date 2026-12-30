@@ -1,10 +1,3 @@
----
-index: 
-tags: []
-date created: Wednesday, 30/12/2026, 11:38:15
-date modified: Wednesday, 30/12/2026, 11:58:46
----
-
 # Duskwake
 
 An original, single-player, third-person action RPG set in a valley suspended above the clouds. A bell keeper has held the sun in the west for forty years. Two towers still answer a human hand.
