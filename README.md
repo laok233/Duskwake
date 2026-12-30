@@ -4,7 +4,9 @@ An original, single-player, third-person action RPG set in a valley suspended ab
 
 ## Play
 
-Open **Duskwake.html** in a current desktop browser with WebGL 2 and hardware acceleration. The game opens directly on Windscar Ridge. Press a key or click to enable audio. Fullscreen, sound, difficulty, camera and graphics controls are in **Settings**.
+Open the hosted game or **Duskwake.html** in a current desktop browser with WebGL 2 and hardware acceleration. The game opens directly on Windscar Ridge. Press a key or click to enable audio. Fullscreen, sound, difficulty, camera and graphics controls are in **Settings**.
+
+If your browser restricts local HTML files, serve the web build using the commands below. A private Site requires the owner’s signed-in account. The game itself runs entirely on your device once it has loaded.
 
 ### First steps
 
@@ -183,6 +185,18 @@ npm start
 Open [localhost on port 3000](http://localhost:3000). The server uses `dist/`. Set the `HOST` and `PORT` environment variables to change the listener. For example, `HOST=127.0.0.1 PORT=3911 npm start` restricts the server to this machine on port 3911. Rebuild and reload after editing the source.
 
 Run `npm run portable` to build both the web folder and a self-contained `Duskwake.html` in the directory **above** the project. This command replaces the previous portable build at that location. All textures, audio, scripts, fonts and third-party notices are included.
+
+### Publish with GitHub Actions
+
+[Build and publish Duskwake](.github/workflows/publish.yml) deploys the web game to GitHub Pages. **Check the Pages visibility before enabling it.** A Pages site can be public even when its repository is private. This deployment is independent of the private ChatGPT Sites release.
+
+1. Use the extracted `duskwake/` folder as the GitHub repository root. Commit `package.json`, `package-lock.json`, `src/`, `public/`, `tools/`, `tests/` and the hidden `.github/workflows/publish.yml`. If you already have the game source, add just the workflow.
+2. In the GitHub repository, open **Settings → Pages → Build and deployment**. Set **Source** to **GitHub Actions**. The workflow uses GitHub’s built-in token. No personal access token or custom secret is needed.
+3. Push to the default branch. If the workflow is already present, choose **Actions → Build and publish Duskwake → Run workflow** and select the default branch. The **github-pages** deployment links to the live game.
+
+Pull requests and manual runs on other branches build and test without deploying. Every successful build offers **Duskwake.html** under **Artifacts** on its run page. To move progress between hosts, use **Settings → Export save** on the old site and **Import save** on the new one.
+
+The workflow uses Node.js 24 and `npm ci`, runs the unit tests, then builds both formats with `npm run portable`. Chromium tests the production game under a project subdirectory and the standalone file offline. Only the tested contents of `dist/` go to Pages. The deploy job has Pages and identity-token permissions and runs no game code.
 
 ### Tests
 
