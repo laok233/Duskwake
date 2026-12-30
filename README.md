@@ -1,6 +1,15 @@
+---
+index: 
+tags: []
+date created: Wednesday, 30/12/2026, 11:38:15
+date modified: Wednesday, 30/12/2026, 11:58:46
+---
+
 # Duskwake
 
 An original, single-player, third-person action RPG set in a valley suspended above the clouds. A bell keeper has held the sun in the west for forty years. Two towers still answer a human hand.
+
+![[Attachments/Duskwake-gameplay.mp4]]
 
 ## Play
 
@@ -228,3 +237,7 @@ All characters, weapons, architecture, levels, encounters, choreography and stor
 The surface maps are processed [Poly Haven](https://polyhaven.com/license) CC0 textures. The game uses [Rock Face 04](https://polyhaven.com/a/rock_face_04), [Bark Brown 02](https://polyhaven.com/a/bark_brown_02), [Castle Brick 01](https://polyhaven.com/a/castle_brick_01), [Rustic Stone Wall](https://polyhaven.com/a/rustic_stone_wall), [Monastery Stone Floor](https://polyhaven.com/a/monastery_stone_floor), [Stony Dirt Path](https://polyhaven.com/a/stony_dirt_path), [Grass Path 3](https://polyhaven.com/a/grass_path_3), [Grey Stone Path](https://polyhaven.com/a/grey_stone_path) and [Rock Surface](https://polyhaven.com/a/rock_surface).
 
 [Three.js](public/three-license.txt) and [meshoptimizer](public/meshoptimizer-license.txt) are included under the MIT license. [Cinzel](public/fonts/cinzel-LICENSE.txt) and [EB Garamond](public/fonts/eb-garamond-LICENSE.txt) are included under the SIL Open Font License. Font files were distributed by Fontsource.
+
+## Notice
+
+Yes, it is vibecoded lol
